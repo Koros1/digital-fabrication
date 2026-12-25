@@ -26,6 +26,7 @@ I then planned a layout with 7 pegs and 1 double bumper.
 
 ## What tools and materials did I use?
 
+- **3D modelling:** Onshape, for the editable models of both pieces
 - **Board:** 4 mm wood, with plus-shaped holes about 10 mm across
 - **Ball:** a marble, 14–16 mm
 - **Planned print settings:** PLA or PETG, 0.16 mm layers, 3 walls, 40% infill, no supports, printed upside down
@@ -53,6 +54,12 @@ The pieces have not been printed yet, so the snap fit still has to be tested on 
 ## What could be improved?
 
 Next, I will measure the holes with a caliper, print one peg and one double bumper, and test the fit before printing the full set.
+
+## Onshape Document
+
+[Open the peg and the double bumper in Onshape](https://cad.onshape.com/documents/ae6315d65391c936605b124e/w/d19be3d671f0e126e9bb4187/e/0cf8ce41f5acfef180a04632)
+
+Each piece has its own tab. The hole size, arm width, board thickness and hole spacing can be changed there.
 
 ## Design Files
 
