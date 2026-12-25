@@ -20,8 +20,6 @@ I then planned a zigzag layout of 9 pegs in the middle three columns.
 
 ## What tools and materials did I use?
 
-I used Claude, an AI assistant, to create the 3D model from a photo of the board and the sizes I gave it, and to simulate the ball rolling down the board.
-
 - **Board:** 4 mm wood, with plus-shaped holes about 10 mm across
 - **Ball:** a marble, 14–16 mm
 - **Planned print settings:** PLA or PETG, 0.16 mm layers, 3 walls, 40% infill, no supports, printed upside down
