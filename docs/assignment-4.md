@@ -1,0 +1,56 @@
+# Assignment 4 — Pinball Board with Snap-In Pegs
+
+## What was the goal?
+
+The goal was to design a 3D-printable peg for my wooden pinball board. The board has a grid of plus-shaped holes, and I wanted pegs that click into any of them, so the ball can bounce off them and the layout can be changed.
+
+![The wooden pinball board with plus-shaped holes and two servo motors](pinball-board.jpg)
+
+## What did I do?
+
+I started from the board, which has 30 plus-shaped holes in 6 rows of 5 and two small servo motors at the bottom.
+
+The peg is a round bumper, 14 mm wide and 14 mm tall, that sits on the board and covers the hole. Underneath, four flexible legs go through the plus and are meant to catch under the board. A stiff core in the middle is meant to stop the peg from sliding sideways.
+
+![The peg from above and from below, showing the four snap-in legs](pinball-peg.png)
+
+I then planned a zigzag layout of 9 pegs in the middle three columns.
+
+![Digital model of the board with 9 pegs in a zigzag layout](pinball-layout.png)
+
+## What tools and materials did I use?
+
+I used Claude, an AI assistant, to create the 3D model from a photo of the board and the sizes I gave it, and to simulate the ball rolling down the board.
+
+- **Board:** 4 mm wood, with plus-shaped holes about 10 mm across
+- **Ball:** a marble, 14–16 mm
+- **Planned print settings:** PLA or PETG, 0.16 mm layers, 3 walls, 40% infill, no supports, printed upside down
+
+The 9 pegs need about 19 g of PLA.
+
+## What went wrong?
+
+The hole size was not certain. I set it to 10 mm, but the photo suggested it could be closer to 10.5 mm. The width of the plus arms, 3.2 mm, was also estimated from the photo.
+
+The spacing was a problem too. A 14–16 mm marble cannot pass between two pegs in neighbouring holes, so filling every hole would block the ball.
+
+## What did I change? How did I solve the problem?
+
+The catches on the legs are sized so that, by calculation, they should still hold if the hole is 10.5 mm. The hole size, arm width and board thickness are adjustable in the model, so the peg can be corrected after measuring.
+
+For the spacing, I left empty holes between the pegs and kept the outer columns free, so the marble does not get stuck against the walls.
+
+## What was the result?
+
+I have a finished digital model of the peg and files ready for printing. In a simulation with the board tilted by 6°, a 16 mm marble reached the bottom from all three starting points tried.
+
+The peg has not been printed yet, so the snap fit still has to be tested on the real board.
+
+## What could be improved?
+
+Next, I will measure the holes with a caliper, print a single peg and test the fit before printing the full set.
+
+## Design Files
+
+- [Single test peg (STL)](https://github.com/Koros1/digital-fabrication/blob/main/pinball-design/pinball_peg.stl)
+- [Set of 9 pegs (3MF)](https://github.com/Koros1/digital-fabrication/blob/main/pinball-design/pinball_pegs_x9.3mf)
