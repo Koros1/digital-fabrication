@@ -57,9 +57,10 @@ Next, I will measure the holes with a caliper, print one peg and one double bump
 
 ## Onshape Document
 
-[Open the peg and the double bumper in Onshape](https://cad.onshape.com/documents/ae6315d65391c936605b124e/w/d19be3d671f0e126e9bb4187/e/0cf8ce41f5acfef180a04632)
+- [Open the peg in Onshape](https://cad.onshape.com/documents/ae6315d65391c936605b124e/w/d19be3d671f0e126e9bb4187/e/59b8830e35e7db1ffe710e8b)
+- [Open the double bumper in Onshape](https://cad.onshape.com/documents/ae6315d65391c936605b124e/w/d19be3d671f0e126e9bb4187/e/0cf8ce41f5acfef180a04632)
 
-Each piece has its own tab. The hole size, arm width, board thickness and hole spacing can be changed there.
+The hole size, arm width, board thickness and hole spacing can be changed there.
 
 ## Design Files
 
